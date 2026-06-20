@@ -1,0 +1,6 @@
+# Claude Code session files
+.claude/
+
+# Editor config
+.sixth/
+*.code-workspace
